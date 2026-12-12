@@ -43,3 +43,7 @@ If you can still power on the laptop,try the following.
 
 # other
 You can find more informations here > https://www.bios-mods.com/forum/Thread-READ-FIRST-Access-Advanced-settings-through-EFI-shell?page=42
+
+# GSetupMod
+https://github.com/MikeWuPing/gsetupmod
+Sadly it does NOT work on insyde bios, the menu can be scaned and listed, but you can not enter any of the menu.
